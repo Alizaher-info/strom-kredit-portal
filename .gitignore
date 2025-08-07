@@ -1,0 +1,15 @@
+# PHP
+/vendor/
+/finanzcms/vendor/
+*.log
+
+# Go
+/stromrechner-go/bin/
+/stromrechner-go/docs/
+/stromrechner-go/*.exe
+
+# Allgemein
+.env
+.DS_Store
+.idea/
+node_modules/

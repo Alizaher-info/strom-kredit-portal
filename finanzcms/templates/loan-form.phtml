@@ -1,0 +1,49 @@
+<h2>💰 Kreditvergleich starten</h2>
+
+<form action="/kredit-berechnen" method="POST">
+    <div>
+        <label for="bank">Bank auswählen:</label>
+        <select name="bank" id="bank" required>
+            <option value="">-- bitte wählen --</option>
+            <option value="DekaBank">DekaBank</option>
+            <option value="Sparkasse">Sparkasse</option>
+            <option value="Check24">Check24</option>
+            <option value="Hausbank">Hausbank</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="amount">Kreditbetrag (€):</label>
+        <input type="number" name="amount" id="amount" min="1000" required>
+    </div>
+
+    <div>
+        <label for="months">Laufzeit (in Monaten):</label>
+        <input type="number" name="months" id="months" min="6" required>
+    </div>
+
+    <button type="submit">🔍 Vergleichen</button>
+</form>
+<style>
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    li article {
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+    }
+    h2 {
+        margin: 0;
+    }
+    a {
+        text-decoration: none;
+        color: #007BFF;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    form {
+        margin-top: 20px;
+    }
+</style>

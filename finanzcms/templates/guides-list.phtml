@@ -1,0 +1,32 @@
+
+<h2>🛠️ Services</h2>
+<ul>
+    <li><a href="/stromrechner">⚡ Stromrechner</a></li>
+    <!-- Future services -->
+    <li><a href="#">🏡 Bausparrechner (coming soon)</a></li>
+    <li><a href="/kreditrechner">💳 Kreditvergleich (coming soon)</a></li>
+</ul>
+
+<hr>
+<h2>📚 Financial Guides</h2>
+<p>Explore our guides to enhance your financial knowledge:</p>
+
+<ul>
+    <?php foreach ($guides as $guide): ?>
+        <li>
+            <article>
+                <h2>
+                    <a href="/guide/<?= htmlspecialchars($guide->slug) ?>">
+                        <?= htmlspecialchars($guide->title) ?>
+                    </a>
+                </h2>
+                <p>by <strong><?= htmlspecialchars($guide->user->name) ?></strong></p>
+            </article>
+        </li>
+    <?php endforeach; ?>
+</ul>
+
+<form method="POST" action="/logout" style="margin-top: 20px;">
+    <button type="submit">Logout</button>
+</form>
+

@@ -1,0 +1,19 @@
+<h2>📘 Neuen Ratgeberartikel hinzufügen</h2>
+
+<form method="POST" action="/guide/create">
+    <label for="title">Titel:</label><br>
+    <input type="text" name="title" id="title" required><br><br>
+
+    <label for="slug">Slug (URL-Name):</label><br>
+    <input type="text" name="slug" id="slug" required><br><br>
+
+    <label for="content">Inhalt:</label><br>
+    <textarea name="content" id="content" rows="6" cols="50" required></textarea><br><br>
+
+    <button type="submit">Speichern</button>
+    
+</form>
+<form method="POST" action="/logout" style="display:inline;">
+        
+    <button type="submit">logout</button>
+    </form>
